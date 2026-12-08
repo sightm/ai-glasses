@@ -1,0 +1,43 @@
+name: 앱 올리기
+description: AI 안경용으로 만든 앱을 토론장 «앱 모음» 에 올립니다(확인한 뒤 richmai.kr/glass 에 겁니다).
+title: "[앱] "
+labels: [app]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        파일은 직접 올리지 않고, 여러분 깃허브 저장소의 Releases 에 둔 것을 연결합니다. **소스가 공개된 앱만** 받습니다.
+  - type: input
+    id: name
+    attributes: {label: 앱 이름}
+    validations: {required: true}
+  - type: input
+    id: desc
+    attributes: {label: 한 줄 설명, placeholder: "예) 안경 버튼을 누르면 사진을 받아 글자를 읽어 줍니다"}
+    validations: {required: true}
+  - type: input
+    id: glasses
+    attributes: {label: 지원 안경, placeholder: "예) HeyCyan W610, Mentra Live"}
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes: {label: 라이선스, placeholder: "예) MIT, Apache-2.0"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: 소스 저장소 주소, placeholder: "https://github.com/<이름>/<저장소>"}
+    validations: {required: true}
+  - type: input
+    id: download
+    attributes: {label: 내려받기 주소(Releases), placeholder: "https://github.com/<이름>/<저장소>/releases"}
+    validations: {required: true}
+  - type: textarea
+    id: shots
+    attributes: {label: 화면 사진(선택), description: 사진을 끌어다 놓으면 올라갑니다.}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: 확인
+      options:
+        - label: 소스가 공개돼 있고, 악성 코드나 몰래 정보를 보내는 기능이 없습니다.
+          required: true
