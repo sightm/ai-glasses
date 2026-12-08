@@ -1,0 +1,38 @@
+name: 호환 제보
+description: 어떤 안경에서 무엇이 되는지 알려 주세요. 확인한 뒤 richmai.kr/glass «호환표» 에 이름과 함께 채웁니다.
+title: "[호환] "
+labels: [compat]
+body:
+  - type: input
+    id: glasses
+    attributes: {label: 안경 이름(모델·펌웨어 판까지), placeholder: "예) W610, 펌웨어 1.00.17"}
+    validations: {required: true}
+  - type: dropdown
+    id: photo
+    attributes: {label: 사진 받기, options: [됨, 안 됨, 모름]}
+    validations: {required: true}
+  - type: dropdown
+    id: mic
+    attributes: {label: 마이크(앱에서 소리 받기), options: [됨, 안 됨, 모름]}
+    validations: {required: true}
+  - type: dropdown
+    id: speaker
+    attributes: {label: 스피커(앱에서 소리 내기), options: [됨, 안 됨, 모름]}
+    validations: {required: true}
+  - type: dropdown
+    id: live
+    attributes: {label: 실시간 영상, options: [됨, 안 됨, 모름]}
+    validations: {required: true}
+  - type: input
+    id: tools
+    attributes: {label: 쓴 앱·도구, placeholder: "예) CyanBridge 2.6.0"}
+  - type: textarea
+    id: how
+    attributes: {label: 확인 방법·근거 링크, description: 직접 해 본 방법이나 공식 문서·글 주소를 적어 주세요.}
+    validations: {required: true}
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: 이름 표시
+      options:
+        - label: 호환표에 제 깃허브 아이디를 «제보» 로 적어도 됩니다.
